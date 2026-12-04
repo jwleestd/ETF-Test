@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_notes": {
     "price": "data.go.kr 증권상품시세정보 getETFPriceInfo (likeItmsNm=배당, top5 by mrktTotAmt) + covered_call_excluded",
     "distribution": "placeholder (to be replaced by public data or issuer)",
@@ -15,12 +15,12 @@
       "listed_date": null,
       "expense_ratio": null,
       "price": {
-        "close": 23150,
-        "change": -15,
-        "change_pct": -0.06,
-        "volume": 312506,
-        "market_cap": 920212500000,
-        "date": "20261202"
+        "close": 23375,
+        "change": 225,
+        "change_pct": 0.97,
+        "volume": 463222,
+        "market_cap": 929156250000,
+        "date": "20261203"
       },
       "distribution": {
         "latest_amount": null,
@@ -50,12 +50,12 @@
       "listed_date": null,
       "expense_ratio": null,
       "price": {
-        "close": 23020,
-        "change": -50,
-        "change_pct": -0.22,
-        "volume": 134568,
-        "market_cap": 650084800000,
-        "date": "20261202"
+        "close": 23505,
+        "change": 485,
+        "change_pct": 2.11,
+        "volume": 140212,
+        "market_cap": 664251300000,
+        "date": "20261203"
       },
       "distribution": {
         "latest_amount": null,
@@ -85,12 +85,12 @@
       "listed_date": null,
       "expense_ratio": null,
       "price": {
-        "close": 11270,
-        "change": -130,
-        "change_pct": -1.14,
-        "volume": 222533,
-        "market_cap": 491372000000,
-        "date": "20261202"
+        "close": 11465,
+        "change": 195,
+        "change_pct": 1.73,
+        "volume": 168597,
+        "market_cap": 499874000000,
+        "date": "20261203"
       },
       "distribution": {
         "latest_amount": null,
@@ -120,12 +120,12 @@
       "listed_date": null,
       "expense_ratio": null,
       "price": {
-        "close": 61310,
-        "change": 315,
-        "change_pct": 0.52,
-        "volume": 35271,
-        "market_cap": 392384000000,
-        "date": "20261202"
+        "close": 62650,
+        "change": 1340,
+        "change_pct": 2.19,
+        "volume": 28069,
+        "market_cap": 400960000000,
+        "date": "20261203"
       },
       "distribution": {
         "latest_amount": null,
@@ -155,12 +155,12 @@
       "listed_date": null,
       "expense_ratio": null,
       "price": {
-        "close": 15600,
-        "change": -85,
-        "change_pct": -0.54,
-        "volume": 124754,
-        "market_cap": 374400000000,
-        "date": "20261202"
+        "close": 15810,
+        "change": 210,
+        "change_pct": 1.35,
+        "volume": 125546,
+        "market_cap": 379440000000,
+        "date": "20261203"
       },
       "distribution": {
         "latest_amount": null,
